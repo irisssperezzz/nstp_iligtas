@@ -30,12 +30,7 @@ class Signup : AppCompatActivity() {
                         val intent = Intent(this, Login::class.java)
                         startActivity(intent)
                     } else {
-                        val err = when (it.exception?.message){
-                            "User already exists" ->
-                                "Login now"
-                            else -> it.exception?.localizedMessage ?: "Signup failed"
-                        }
-                        Toast.makeText(this, err, Toast.LENGTH_SHORT).show()
+                        Toast.makeText(this, "Error, check your credentials", Toast.LENGTH_SHORT).show()
                     }
                 }
             } else {

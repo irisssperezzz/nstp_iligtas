@@ -37,12 +37,7 @@ class Login : AppCompatActivity() {
                         val intent = Intent(this, MainActivity::class.java)
                         startActivity(intent)
                     } else {
-                        val err = when (it.exception?.message){
-                            "User not found" ->
-                                "Signup first"
-                            else -> it.exception?.localizedMessage ?: "Login failed"
-                        }
-                        Toast.makeText(this, err, Toast.LENGTH_SHORT).show()
+                        Toast.makeText(this, "Error, check your credentials", Toast.LENGTH_SHORT).show()
                     }
                 }
             } else {
