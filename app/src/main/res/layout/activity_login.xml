@@ -90,7 +90,7 @@
             android:drawableStart="@drawable/pass"
             android:drawablePadding="10dp"
             android:hint="@string/password"
-            android:inputType="text"
+            android:inputType="textPassword"
             android:paddingLeft="15dp"
             android:textColor="@color/black"
             app:layout_constraintBottom_toTopOf="@+id/login"
@@ -106,12 +106,12 @@
             android:background="@drawable/border"
             android:text="@string/login"
             android:textSize="30sp"
-            app:layout_constraintBottom_toTopOf="@+id/redirect"
+            app:layout_constraintBottom_toTopOf="@+id/redirect_to_signup"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent" />
 
         <TextView
-            android:id="@+id/redirect"
+            android:id="@+id/redirect_to_signup"
             android:layout_width="match_parent"
             android:layout_height="54dp"
             android:fontFamily="@font/bayon"
