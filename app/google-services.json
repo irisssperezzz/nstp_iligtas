@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "78132711156",
+    "project_id": "iligtas-19bcd",
+    "storage_bucket": "iligtas-19bcd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78132711156:android:b41ec1b66008a3108998a1",
+        "android_client_info": {
+          "package_name": "com.example.iligtas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeCdH0IxbggqpHc8iha84y6Dh9z53uvMI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
