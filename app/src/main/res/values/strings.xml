@@ -1,3 +1,10 @@
 <resources>
-    <string name="app_name">iligtas</string>
+    <string name="app_name">I-LIGTAS</string>
+    <string name="bdd">Blood Donation Drive</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="password">Password</string>
+    <string name="email_address">Email address</string>
+    <string name="already_a_user_login_here">Already a user? Login here</string>
+    <string name="no_account_register_here">No account? Register here</string>
+    <string name="login">Login</string>
 </resources>
