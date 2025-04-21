@@ -8,4 +8,8 @@
     <string name="no_account_register_here">No account? Register here</string>
     <string name="login">Login</string>
     <string name="log_out">Log out</string>
+    <string name="bulletin">Bulletin</string>
+    <string name="donate">Donate</string>
+    <string name="request">Request</string>
+    <string name="profile">Profile</string>
 </resources>

@@ -11,23 +11,34 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Iligtas">
         <activity
-            android:name=".MainActivity"
+            android:name=".Profile"
             android:exported="false"
             android:launchMode="singleInstance"/>
+        <activity
+            android:name=".Request"
+            android:exported="false"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:name=".Donate"
+            android:exported="false"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:launchMode="singleInstance" />
         <activity
             android:name=".Login"
             android:exported="true"
             android:launchMode="singleTop">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
         <activity
             android:name=".Signup"
             android:exported="false"
-            android:launchMode="singleTask"/>
+            android:launchMode="singleTask" />
     </application>
 
 </manifest>
