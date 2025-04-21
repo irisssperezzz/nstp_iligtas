@@ -26,6 +26,11 @@ class Login : AppCompatActivity() {
             finish()
         }
 
+        binding.redirectToSignup.setOnClickListener {
+            val signupIntent = Intent(this, Signup::class.java)
+            startActivity(signupIntent)
+        }
+
         binding.login.setOnClickListener {
             val email = binding.signEmail.text.toString()
             val password = binding.pass.text.toString()
@@ -42,11 +47,6 @@ class Login : AppCompatActivity() {
                 }
             } else {
                 Toast.makeText(this, "Empty Fields Are not Allowed !!", Toast.LENGTH_SHORT).show()
-            }
-
-            binding.redirectToSignup.setOnClickListener {
-                val signupIntent = Intent(this, Signup::class.java)
-                startActivity(signupIntent)
             }
 
         }
